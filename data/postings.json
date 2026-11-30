@@ -229,6 +229,22 @@
     "llm_processed": false
   },
   {
+    "id": "a7a5e7bbe228",
+    "title": "「ビジネスアイデア提案会2027 ポスター発表者募集」のご案内（茨城県産業技術イノベーションセンター）",
+    "org": "いばらき中小企業グローバル推進機構",
+    "source_id": "iis-net",
+    "category": "prefecture",
+    "area": "茨城県",
+    "status": "不明",
+    "url": "https://www.itic.pref.ibaraki.jp/infolist/recruiting/info-20261127",
+    "source_type": "detail",
+    "fetched_at": "2026-11-30T02:52:34.306Z",
+    "first_seen": "2026-11-30T02:52:34.306Z",
+    "match_score": 73,
+    "match_reason": "エリア一致(茨城県) / 専門一致: AI,生産性向上,省力化",
+    "llm_processed": false
+  },
+  {
     "id": "0b61f65408b0",
     "title": "8/7まで！企業の挑戦、募集中！ 投稿日 2026年6月18日",
     "org": "熊谷商工会議所",
@@ -392,6 +408,23 @@
     "llm_processed": false
   },
   {
+    "id": "8b8558d33e0f",
+    "title": "令和9年度 デジタルマーケティング支援事業(国内向け)におけるデジタルマーケティングアドバイザー募集について",
+    "org": "東京都中小企業振興公社 専門家募集",
+    "source_id": "tokyo-kosha-senmonka",
+    "category": "prefecture",
+    "area": "東京都",
+    "deadline": "2026-12-20",
+    "status": "不明",
+    "url": "https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/2611/30_01.html",
+    "source_type": "detail",
+    "fetched_at": "2026-11-30T02:52:34.306Z",
+    "first_seen": "2026-11-30T02:52:34.306Z",
+    "match_score": 67,
+    "match_reason": "エリア一致(東京都) / 近郊(東京) / 専門一致: DX,デジタル,販路開拓",
+    "llm_processed": false
+  },
+  {
     "id": "9a178bfac275",
     "title": "専門家派遣事業",
     "org": "熊谷商工会議所",
@@ -438,6 +471,23 @@
     "first_seen": "2026-11-11T01:24:17.660Z",
     "match_score": 66,
     "match_reason": "エリア一致(東京都) / 近郊(東京) / 専門一致: 販路開拓,事業承継,創業",
+    "llm_processed": false
+  },
+  {
+    "id": "386ed3850ff9",
+    "title": "2026.11.30 募集中＜丸の内＞３F Advance Port／12月のイベント",
+    "org": "TOKYO創業ステーション",
+    "source_id": "startup-station",
+    "category": "incubation",
+    "area": "東京都",
+    "deadline": "2026-11-27",
+    "status": "募集中",
+    "url": "https://startup-station.jp/info20261130",
+    "source_type": "detail",
+    "fetched_at": "2026-11-30T02:52:34.306Z",
+    "first_seen": "2026-11-30T02:52:34.306Z",
+    "match_score": 66,
+    "match_reason": "エリア一致(東京都) / 近郊(東京) / 専門一致: AI,創業",
     "llm_processed": false
   },
   {
