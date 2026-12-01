@@ -3388,6 +3388,23 @@
     "llm_processed": false
   },
   {
+    "id": "27e515aef6a7",
+    "title": "2026/12/01 【令和9年1月8日(金)まで】佐野商工会議所 採用職員募集要項のご案内",
+    "org": "佐野商工会議所",
+    "source_id": "sano-cci",
+    "category": "cci",
+    "area": "栃木県佐野市",
+    "deadline": "2027-01-08",
+    "status": "不明",
+    "url": "https://www.sanocci.or.jp/post-4873",
+    "source_type": "pdf",
+    "fetched_at": "2026-12-01T10:06:38.372Z",
+    "first_seen": "2026-12-01T10:06:38.372Z",
+    "match_score": 18,
+    "match_reason": "エリア一致(栃木県) / 減点: 正職員",
+    "llm_processed": false
+  },
+  {
     "id": "ad550024ada8",
     "title": "労働者派遣",
     "org": "JETRO 調達・公募情報",

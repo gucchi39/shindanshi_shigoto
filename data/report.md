@@ -1,20 +1,19 @@
-# 公的機関 案件レポート (2026-11-30)
+# 公的機関 案件レポート (2026-12-01)
 
-- 収集済み: 209件（うち募集中・通年など 196件）
-- 今回の新着: 4件 / 取得失敗: 9件
+- 収集済み: 210件（うち募集中・通年など 197件）
+- 今回の新着: 3件 / 取得失敗: 10件
 
 ## ⏰ 締切間近
 
-- **あと14日** [創業支援施設の運営事業（多摩）におけるインキュベーションマネージャー募集について](https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/2611/25_01.html)（東京都中小企業振興公社 専門家募集 / 締切 2026-12-14）
+- **本日締切** [課題解決型技術開発促進事業（試作品開発・改良助成）に係る「コーディネータ」募集について](https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/2609/11_01.html)（東京都中小企業振興公社 専門家募集 / 締切 2026-12-01）
 
 ## 🆕 新着
 
 | スコア | 案件 | 機関 | エリア | 締切/状態 | 要件・注意 |
 |---|---|---|---|---|---|
-| 73 | [「ビジネスアイデア提案会2027 ポスター発表者募集」のご案内（茨城県産業技術イノベーションセンター）](https://www.itic.pref.ibaraki.jp/infolist/recruiting/info-20261127) | いばらき中小企業グローバル推進機構 | 茨城県 | 不明 |  |
-| 67 | [令和9年度 デジタルマーケティング支援事業(国内向け)におけるデジタルマーケティングアドバイザー募集について](https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/2611/30_01.html) | 東京都中小企業振興公社 専門家募集 | 東京都 | 2026-12-20 |  |
-| 66 | [2026.11.30 募集中＜丸の内＞３F Advance Port／12月のイベント](https://startup-station.jp/info20261130) | TOKYO創業ステーション | 東京都 | 2026-11-27 |  |
-| 36 | [栃木県庁 産業労働観光部 が更新されました](https://www.pref.tochigi.lg.jp/sangyou/index.html) | 栃木県庁 産業労働観光部 | 栃木県 | 不明 |  |
+| 60 | [IT導入補助金 IT導入支援事業者 が更新されました](https://it-shien.smrj.go.jp/) | IT導入補助金 IT導入支援事業者 | 全国 | 締切 |  |
+| 48 | [栃木県庁 産業労働観光部 が更新されました](https://www.pref.tochigi.lg.jp/sangyou/index.html) | 栃木県庁 産業労働観光部 | 栃木県 | 募集中 |  |
+| 18 | [2026/12/01 【令和9年1月8日(金)まで】佐野商工会議所 採用職員募集要項のご案内](https://www.sanocci.or.jp/post-4873) | 佐野商工会議所 | 栃木県佐野市 | 2027-01-08 |  |
 
 ## 📋 全案件（スコア順・締切済み除く）
 
@@ -215,12 +214,14 @@
 | 18 | [協力団体 【大田区】おおた健康経営事業所募集のご案内 2026-07-13](https://www.city.ota.tokyo.jp/seikatsu/hoken/jigyousha/kenko_jigyousyo/ota-kenko-keiei.html) | 大田区産業振興協会 | 東京都大田区 | 不明 |  |
 | 18 | [「令和9・10月度入札参加資格審査申請受付開始」のお知らせ](https://www.city.moka.lg.jp/shigoto_sangyo/nyusatsu/10/27269.html) | 真岡商工会議所 | 栃木県真岡市 | 2027-04-01 |  |
 | 18 | [さいたま医療ものづくり都市構想「試作開発ラボ（JR北与野駅徒歩1分）」利用者の募集](https://www.sozo-saitama.or.jp/topic/medical_labo2026) | さいたま市産業創造財団 | 埼玉県さいたま市 | 不明 |  |
+| 18 | [2026/12/01 【令和9年1月8日(金)まで】佐野商工会議所 採用職員募集要項のご案内](https://www.sanocci.or.jp/post-4873) | 佐野商工会議所 | 栃木県佐野市 | 2027-01-08 |  |
 | 13 | [労働者派遣](https://www.jetro.go.jp/procurement/bidtop/bid/service03) | JETRO 調達・公募情報 | 全国 | 不明 |  |
 
 ## ⚠️ 取得失敗
 
 - chusho119: fetch failed: https://chusho119.go.jp/ (TypeError: fetch failed)
 - chusho-nintei: fetch failed: https://www.chusho.meti.go.jp/keiei/kakushin/nintei/ (Error: HTTP 403)
+- jetro-procurement: fetch failed: https://www.jetro.go.jp/procurement/ (Error: HTTP 403)
 - kanto-meti-oi: fetch failed: https://www.kanto.meti.go.jp/seisaku/open_innovation/index.html (Error: HTTP 403)
 - kanto-meti-koubo: fetch failed: https://www.kanto.meti.go.jp/koubo/index.html (Error: HTTP 403)
 - smartsme: fetch failed: https://smartsme.go.jp/ (TypeError: fetch failed)
