@@ -2037,6 +2037,22 @@
     "llm_processed": false
   },
   {
+    "id": "7720f0bbbf04",
+    "title": "2026.12.02 ＜TAMA＞相談員変更のお知らせ 2026年12月、2027年1月",
+    "org": "TOKYO創業ステーション",
+    "source_id": "startup-station",
+    "category": "incubation",
+    "area": "東京都",
+    "status": "不明",
+    "url": "https://startup-station.jp/info20261130tama",
+    "source_type": "detail",
+    "fetched_at": "2026-12-02T16:57:50.740Z",
+    "first_seen": "2026-12-02T16:57:50.740Z",
+    "match_score": 39,
+    "match_reason": "エリア一致(東京都) / 近郊(東京) / 専門一致: 創業",
+    "llm_processed": false
+  },
+  {
     "id": "9dc00f8766db",
     "title": "よろず支援拠点 チーフコーディネーター 佐藤 創 So Sato IT企業のプロジェクトマネージャーが、輝く中小企業の創出を志し、中小企業診断士資格を取得、公的支援者へ転身！",
     "org": "よろず支援拠点 全国本部 公募一覧",
@@ -3091,6 +3107,38 @@
     "first_seen": "2026-11-28T03:26:58.618Z",
     "match_score": 33,
     "match_reason": "エリア一致(東京都) / 近郊(東京)",
+    "llm_processed": false
+  },
+  {
+    "id": "a5654d0fa292",
+    "title": "栃木県人口未来アドバイザー講師派遣の御案内【栃木県】",
+    "org": "宇都宮商工会議所",
+    "source_id": "utsunomiya-cci",
+    "category": "cci",
+    "area": "栃木県宇都宮市",
+    "status": "不明",
+    "url": "https://www.pref.tochigi.lg.jp/a03/documents/20260413144521.pdf",
+    "source_type": "pdf",
+    "fetched_at": "2026-12-02T16:57:50.740Z",
+    "first_seen": "2026-12-02T16:57:50.740Z",
+    "match_score": 33,
+    "match_reason": "エリア一致(栃木県) / 近郊(宇都宮)",
+    "llm_processed": false
+  },
+  {
+    "id": "88a9977aedeb",
+    "title": "日本産酒類（主に日本酒）の冷蔵混載輸送の実証調査事業 参加事業所募集【国税庁】",
+    "org": "宇都宮商工会議所",
+    "source_id": "utsunomiya-cci",
+    "category": "cci",
+    "area": "栃木県宇都宮市",
+    "status": "不明",
+    "url": "https://www.nta.go.jp/taxes/sake/boshujoho/index.htm",
+    "source_type": "detail",
+    "fetched_at": "2026-12-02T16:57:50.740Z",
+    "first_seen": "2026-12-02T16:57:50.740Z",
+    "match_score": 33,
+    "match_reason": "エリア一致(栃木県) / 近郊(宇都宮)",
     "llm_processed": false
   },
   {
