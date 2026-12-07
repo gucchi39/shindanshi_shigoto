@@ -3423,6 +3423,22 @@
     "llm_processed": false
   },
   {
+    "id": "2915a82d5786",
+    "title": "宮城県よろず支援拠点コーディネーターの公募を開始いたしました。（令和９年１月２9日（金）必着）",
+    "org": "よろず支援拠点 全国本部 公募一覧",
+    "source_id": "yorozu-honbu",
+    "category": "national",
+    "area": "全国",
+    "status": "不明",
+    "url": "https://r.goope.jp/srp-04/info/7020270",
+    "source_type": "detail",
+    "fetched_at": "2026-12-07T02:46:39.035Z",
+    "first_seen": "2026-12-07T02:46:39.035Z",
+    "match_score": 28,
+    "match_reason": "全国対象",
+    "llm_processed": false
+  },
+  {
     "id": "ed9f6ee758f2",
     "title": "【重要】保証料の上乗せという経営者保証機能を代替する手法を活用した制度等の事前審査開始について",
     "org": "東京信用保証協会",
@@ -3534,6 +3550,23 @@
     "first_seen": "2026-12-01T10:06:38.372Z",
     "match_score": 18,
     "match_reason": "エリア一致(栃木県) / 減点: 正職員",
+    "llm_processed": false
+  },
+  {
+    "id": "40d80c7b8263",
+    "title": "協力団体 【大田区 令和9年4月任用】大田区観光地域事業支援員（会計年度任用職員）の募集 2026-12-07",
+    "org": "大田区産業振興協会",
+    "source_id": "pio-ota",
+    "category": "city",
+    "area": "東京都大田区",
+    "deadline": "2026-11-24",
+    "status": "不明",
+    "url": "https://www.city.ota.tokyo.jp/s_boshu/kaikei/kankochikishienin.html",
+    "source_type": "detail",
+    "fetched_at": "2026-12-07T02:46:39.035Z",
+    "first_seen": "2026-12-07T02:46:39.035Z",
+    "match_score": 18,
+    "match_reason": "エリア一致(東京都) / 近郊(東京) / 減点: 会計年度任用職員",
     "llm_processed": false
   },
   {
