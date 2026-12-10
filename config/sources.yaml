@@ -55,6 +55,8 @@ sources:
     title_exclude:
       - MEDISO
       - BRAIN
+      - NEDO
+      - ディープテック
     priority: low
     recruit_type: 支援担当者・協力専門家
     notes: 窓口支援担当者の募集は各県受託機関経由のことが多い
@@ -193,7 +195,7 @@ sources:
     name: 栃木県信用保証協会
     category: guarantee
     area: 栃木県
-    url: https://www.cgc-tochigi.or.jp/
+    url: https://www.cgc-tochigi.or.jp/network_03
     priority: low
     recruit_type: 専門家派遣の登録専門家
     notes: 経営支援（専門家派遣）事業あり
@@ -339,9 +341,11 @@ sources:
     category: prefecture
     area: 埼玉県
     url: https://www.saitama-j.or.jp/pages/150/
+    watch_only: true
     priority: high
     recruit_type: 登録専門家募集
     notes: 専門家登録の募集時期を重点監視
+    # 2026-12: リンクをたどるとサイト共通メニュー（専門家リスト・FAQ等）を拾うのでページ更新の検知だけにした。12/10時点「募集終了」表示
     # 2026-12: サイト移転で旧URL(kikaku/senmonka)が404。現行は「支援専門家のご案内」。登録は5年ごと（前回2022年）、謝金1回2時間2万円
 
   - id: saitama-dx
@@ -542,7 +546,7 @@ sources:
     name: 中小機構 関東本部 公募情報
     category: national
     area: 関東
-    url: https://smrj.go.jp/regional_hq/kanto/org/solicitation/index.html
+    url: https://www.smrj.go.jp/regional_hq/kanto/org/solicitation/index.html
     priority: high
     recruit_type: 中小企業アドバイザー（経営支援・海外展開など）関東本部分
     notes: 本部の公募一覧に出ない関東本部独自の募集を拾う
@@ -551,7 +555,8 @@ sources:
     name: うつのみやデジタルスクエア（宇都宮市）
     category: city
     area: 栃木県宇都宮市
-    url: https://u-digitalsquare.city.utsunomiya.lg.jp/
+    url: https://u-digitalsquare.jp/
+    # 2026-12: u-digitalsquare.city.utsunomiya.lg.jp のトップは巡回で404。PDF類だけがそちらにある
     priority: high
     recruit_type: デジタル専門家の事前登録
     notes: 市のデジタル専門家派遣。AI/DX専門と直結。担当は宇都宮市デジタル政策課
@@ -561,6 +566,8 @@ sources:
     category: prefecture
     area: 茨城県
     url: https://www.yorozu-ibaraki.go.jp/
+    disabled: true
+    # 2026-12: ボット拒否（403）。公募は iis-net（いばらき中小企業グローバル推進機構）にも載るのでそちらで拾う
     priority: high
     recruit_type: コーディネーター（販路系など）・生産性向上支援サポーター
     notes: 2026年度はサポーター4〜5月・9月、コーディネーター9月に公募
@@ -598,6 +605,7 @@ sources:
     category: city
     area: 東京都新宿区
     url: https://www.city.shinjuku.lg.jp/kusei/jinji01_001005.html
+    title_require: ["相談員", "専門員", "経営相談", "商工相談"]
     priority: medium
     recruit_type: 経営相談員（中小企業診断士が要件、会計年度任用＝雇用）
     notes: 2026年度は4名。年度替わり前の冬に募集が出る
@@ -607,6 +615,7 @@ sources:
     category: city
     area: 東京都港区
     url: https://www.city.minato.tokyo.jp/kuse/saiyo/index04-igai.html
+    title_require: ["相談員", "専門員", "経営相談", "商工相談"]
     priority: medium
     recruit_type: 商工相談員（中小企業診断士が必須、会計年度任用＝雇用）
     notes: 2026年度は2名、受付1/15〜1/30。11/30付のPDF（documents/183494/）が2027年度版の可能性あり

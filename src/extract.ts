@@ -90,7 +90,7 @@ const NOISE_TITLE_PATTERNS: RegExp[] = [
 /** セミナー・研修・講習・説明会は事業者向けが大半。講師や研修の受託（運営業務）は支援側なので残す。 */
 const EVENT_WORDS = /(セミナー|研修|講習|説明会)/;
 const EVENT_SUPPLY_SIDE = /(講師|研修業務|運営業務)/;
-const MORE_NOISE = /(を開催(します|いたします)|開催のお知らせ|契約職員|臨時職員|ポスター発表|発表者?募集|競争参加資格|労働者派遣)/;
+const MORE_NOISE = /(事務担当|事務補助|アシスタント|を開催(します|いたします)|開催のお知らせ|契約職員|臨時職員|ポスター発表|発表者?募集|競争参加資格|労働者派遣)/;
 
 /**
  * 見出しの頭で「専門家側の役職 ＋ 募集/公募/委嘱/登録」がはっきり言えているものは、
@@ -104,6 +104,7 @@ const HEAD_LEN = 90; // アンカーに本文の抜粋が混ざるサイトが�
 export function isNoiseTitle(fullTitle: string, source: SourceConfig): boolean {
   const title = fullTitle.replace(/\s+/g, " ").slice(0, HEAD_LEN);
   if (source.title_exclude?.some((w) => title.includes(w))) return true;
+  if (source.title_require && !source.title_require.some((w) => title.includes(w))) return true;
   if (EXPERT_RECRUIT.test(title)) return false;
   if (NOISE_TITLE_PATTERNS.some((re) => re.test(title))) return true;
   if (MORE_NOISE.test(title)) return true;
