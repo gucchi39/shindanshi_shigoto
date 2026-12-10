@@ -601,3 +601,12 @@ sources:
     priority: medium
     recruit_type: 経営相談員（中小企業診断士が要件、会計年度任用＝雇用）
     notes: 2026年度は4名。年度替わり前の冬に募集が出る
+
+  - id: minato-kaikei
+    name: 港区 会計年度任用職員の募集（商工相談員）
+    category: city
+    area: 東京都港区
+    url: https://www.city.minato.tokyo.jp/kuse/saiyo/index04-igai.html
+    priority: medium
+    recruit_type: 商工相談員（中小企業診断士が必須、会計年度任用＝雇用）
+    notes: 2026年度は2名、受付1/15〜1/30。11/30付のPDF（documents/183494/）が2027年度版の可能性あり

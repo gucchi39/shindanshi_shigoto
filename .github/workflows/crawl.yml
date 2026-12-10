@@ -44,5 +44,6 @@ jobs:
             echo "変更なし"
           else
             git commit -m "chore: crawl $(TZ=Asia/Tokyo date +%Y-%m-%d)"
+            git pull --rebase
             git push
           fi
