@@ -619,3 +619,12 @@ sources:
     priority: medium
     recruit_type: 商工相談員（中小企業診断士が必須、会計年度任用＝雇用）
     notes: 2026年度は2名、受付1/15〜1/30。11/30付のPDF（documents/183494/）が2027年度版の可能性あり
+
+  - id: tokyo-yorozu-seisansei
+    name: 東京都よろず支援拠点 生産性向上支援センター
+    category: prefecture
+    area: 東京都
+    url: https://tokyoyorozu-seisansei.go.jp/
+    priority: high
+    recruit_type: 生産性向上支援サポーター（省力化・デジタル化の伴走支援）
+    notes: 2026年4月に各県よろず内に設置。サポーター公募は本体（tokyoyorozu.go.jp）ではなくこちらに出る。2026-12-10に令和9年度分の公募（/282/）を確認
