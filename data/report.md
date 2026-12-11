@@ -1,26 +1,21 @@
-# 公的機関 案件レポート (2026-12-10)
+# 公的機関 案件レポート (2026-12-11)
 
-- 収集済み: 78件（うち募集中・通年など 75件）
-- 今回の新着: 14件 / 取得失敗: 5件
+- 収集済み: 80件（うち募集中・通年など 77件）
+- 今回の新着: 4件 / 取得失敗: 6件
+
+## ⏰ 締切間近
+
+- **本日締切** [令和9年度に向けた海外展開支援に係る中小企業アドバイザーの募集［中小機構からスポットで業務を受ける専門家］](https://www.smrj.go.jp/procurement/solicitation/qsktgp000000ltio.html)（中小機構 調達・公募情報 / 締切 2026-12-11）
+- **あと3日** [創業支援施設の運営事業（多摩）におけるインキュベーションマネージャー募集について](https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/2611/25_01.html)（東京都中小企業振興公社 専門家募集 / 締切 2026-12-14）
 
 ## 🆕 新着
 
 | スコア | 案件 | 機関 | エリア | 締切/状態 | 要件・注意 |
 |---|---|---|---|---|---|
-| 73 | [アドバイザーのご紹介](https://www.smrj.go.jp/regional_hq/kanto/sme/jgoodtech/mpjnpl0000004750.html) | 中小機構 関東本部 公募情報 | 関東 | 不明 |  |
 | 60 | [IT導入補助金 IT導入支援事業者 が更新されました](https://it-shien.smrj.go.jp/) | IT導入補助金 IT導入支援事業者 | 全国 | 締切 |  |
-| 55 | [お知らせ 2026/12/9 東京都よろず支援拠点「生産性向上支援サポーター」の公募について 一般社団法人東京都中小企業診断士協会では、東京都よろず支援拠点生産性向上支援センター事業における、生産性向上支援サポーターを公募します。](https://tokyoyorozu-seisansei.go.jp/282) | 東京都よろず支援拠点 生産性向上支援センター | 東京都 | 不明 |  |
-| 49 | [アドバイザーのご紹介](https://www.smrj.go.jp/regional_hq/kanto/sme/jigyokei/f7mbjf000000f6at.html) | 中小機構 関東本部 公募情報 | 関東 | 不明 |  |
-| 46 | [サポーターのご紹介生産性向上支援センターご案内リーフレット](https://tokyoyorozu-seisansei.go.jp/wp_kanri/wp-content/themes/seisansei/assets/pdf/supporter.pdf) | 東京都よろず支援拠点 生産性向上支援センター | 東京都 | 不明 |  |
-| 43 | [非常勤嘱託職員（業務支援専門員）の 募集開始について](https://www.smrj.go.jp/recruiting/fqlu4c0000009hoz-att/20260127_saiyo01.pdf) | 中小機構 関東本部 公募情報 | 関東 | 2026-02-13 |  |
-| 41 | [非常勤嘱託職員（共済普及相談員）の 募集開始について](https://www.smrj.go.jp/recruiting/fqlu4c00000089k2-att/20260115_saiyo04.pdf) | 中小機構 関東本部 公募情報 | 関東 | 2026-02-09 |  |
-| 39 | [栃木県庁 産業労働観光部 が更新されました](https://www.pref.tochigi.lg.jp/sangyou/index.html) | 栃木県庁 産業労働観光部 | 栃木県 | 不明 |  |
-| 39 | [公募情報（終了分）](https://www.smrj.go.jp/regional_hq/kanto/solicitation/expiry/index.html) | 中小機構 関東本部 公募情報 | 関東 | 2026-10-21 |  |
-| 33 | [【山梨県事業者向け】外国人モニターテストマーケティング事業への参加者募集！（PDF:763 KB）](https://www.smrj.go.jp/regional_hq/kanto/news/2025/prmrko0000000md3-att/prmrko0000000mf1.pdf) | 中小機構 関東本部 公募情報 | 関東 | 不明 |  |
-| 33 | [【活動報告】令和6年度功労者感謝状の贈呈、中小企業応援士の委嘱について](https://www.smrj.go.jp/regional_hq/kanto/information/rvuad10000006v45.html) | 中小機構 関東本部 公募情報 | 関東 | 不明 |  |
-| 32 | [令和9年度会計年度任用職員(就学相談員)の募集案内](https://www.city.minato.tokyo.jp/tokubetsushientan/syuugakusoudanin2026.html) | 港区 会計年度任用職員の募集（商工相談員） | 東京都港区 | 2027-04-01 |  |
-| 28 | [2026年度調達見通し（104KB）](https://www.jetro.go.jp/ext_images/procurement/pdf/20261201.pdf) | JETRO 調達・公募情報 | 全国 | 不明 |  |
-| 8 | [【調達・公募情報】賃貸施設における建物総合管理業務](https://www.smrj.go.jp/procurement/bid/list/2026/qsktgp000000be4r.html) | 中小機構 関東本部 公募情報 | 関東 | 不明 |  |
+| 28 | [令和9年度に向けた海外展開支援に係る中小企業アドバイザーの募集［中小機構からスポットで業務を受ける専門家］](https://www.smrj.go.jp/procurement/solicitation/qsktgp000000ltio.html) | 中小機構 調達・公募情報 | 全国 | 2026-12-11 |  |
+| 26 | [栃木県庁 産業労働観光部 が更新されました](https://www.pref.tochigi.lg.jp/sangyou/index.html) | 栃木県庁 産業労働観光部 | 栃木県 | 不明 |  |
+| 18 | [・令和8年度 新宿区職員募集案内（看護師）.pdf](https://www.city.shinjuku.lg.jp/content/000473012.pdf) | 新宿区 会計年度任用職員の募集（経営相談員） | 東京都新宿区 | 2026-12-15 |  |
 
 ## 📋 全案件（スコア順・締切済み除く）
 
@@ -100,6 +95,8 @@
 | 28 | [令和9年度に向けた海外展開支援に係る中小企業アドバイザーの募集［中小機構の各地域本部等を拠点として活動する専門家］](https://www.smrj.go.jp/procurement/solicitation/qsktgp000000c6sw.html) | 中小機構 調達・公募情報 | 全国 | 2026-10-21 |  |
 | 28 | [宮城県よろず支援拠点コーディネーターの公募を開始いたしました。（令和９年１月２9日（金）必着）](https://r.goope.jp/srp-04/info/7020270) | よろず支援拠点 全国本部 公募一覧 | 全国 | 不明 |  |
 | 28 | [2026年度調達見通し（104KB）](https://www.jetro.go.jp/ext_images/procurement/pdf/20261201.pdf) | JETRO 調達・公募情報 | 全国 | 不明 |  |
+| 28 | [令和9年度に向けた海外展開支援に係る中小企業アドバイザーの募集［中小機構からスポットで業務を受ける専門家］](https://www.smrj.go.jp/procurement/solicitation/qsktgp000000ltio.html) | 中小機構 調達・公募情報 | 全国 | 2026-12-11 |  |
+| 18 | [・令和8年度 新宿区職員募集案内（看護師）.pdf](https://www.city.shinjuku.lg.jp/content/000473012.pdf) | 新宿区 会計年度任用職員の募集（経営相談員） | 東京都新宿区 | 2026-12-15 |  |
 | 8 | [【調達・公募情報】賃貸施設における建物総合管理業務](https://www.smrj.go.jp/procurement/bid/list/2026/qsktgp000000be4r.html) | 中小機構 関東本部 公募情報 | 関東 | 不明 |  |
 
 ## ⚠️ 取得失敗
@@ -107,6 +104,7 @@
 - chusho-nintei: fetch failed: https://www.chusho.meti.go.jp/keiei/kakushin/nintei/ (Error: HTTP 403)
 - kanto-meti-oi: fetch failed: https://www.kanto.meti.go.jp/seisaku/open_innovation/index.html (Error: HTTP 403)
 - kanto-meti-koubo: fetch failed: https://www.kanto.meti.go.jp/koubo/index.html (Error: HTTP 403)
+- monodukuri-hojo: fetch failed: https://portal.monodukuri-hojo.jp/ (TypeError: fetch failed)
 - tochigi-cgc: fetch failed: https://www.cgc-tochigi.or.jp/network_03 (TypeError: fetch failed)
 - utsunomiya-digital: robots.txt disallows: https://u-digitalsquare.jp/
 
