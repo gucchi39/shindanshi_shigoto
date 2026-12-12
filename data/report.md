@@ -1,21 +1,11 @@
-# 公的機関 案件レポート (2026-12-11)
+# 公的機関 案件レポート (2026-12-12)
 
 - 収集済み: 80件（うち募集中・通年など 77件）
-- 今回の新着: 4件 / 取得失敗: 6件
+- 今回の新着: 0件 / 取得失敗: 5件
 
 ## ⏰ 締切間近
 
-- **本日締切** [令和9年度に向けた海外展開支援に係る中小企業アドバイザーの募集［中小機構からスポットで業務を受ける専門家］](https://www.smrj.go.jp/procurement/solicitation/qsktgp000000ltio.html)（中小機構 調達・公募情報 / 締切 2026-12-11）
-- **あと3日** [創業支援施設の運営事業（多摩）におけるインキュベーションマネージャー募集について](https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/2611/25_01.html)（東京都中小企業振興公社 専門家募集 / 締切 2026-12-14）
-
-## 🆕 新着
-
-| スコア | 案件 | 機関 | エリア | 締切/状態 | 要件・注意 |
-|---|---|---|---|---|---|
-| 60 | [IT導入補助金 IT導入支援事業者 が更新されました](https://it-shien.smrj.go.jp/) | IT導入補助金 IT導入支援事業者 | 全国 | 締切 |  |
-| 28 | [令和9年度に向けた海外展開支援に係る中小企業アドバイザーの募集［中小機構からスポットで業務を受ける専門家］](https://www.smrj.go.jp/procurement/solicitation/qsktgp000000ltio.html) | 中小機構 調達・公募情報 | 全国 | 2026-12-11 |  |
-| 26 | [栃木県庁 産業労働観光部 が更新されました](https://www.pref.tochigi.lg.jp/sangyou/index.html) | 栃木県庁 産業労働観光部 | 栃木県 | 不明 |  |
-| 18 | [・令和8年度 新宿区職員募集案内（看護師）.pdf](https://www.city.shinjuku.lg.jp/content/000473012.pdf) | 新宿区 会計年度任用職員の募集（経営相談員） | 東京都新宿区 | 2026-12-15 |  |
+- **あと3日** [・令和8年度 新宿区職員募集案内（看護師）.pdf](https://www.city.shinjuku.lg.jp/content/000473012.pdf)（新宿区 会計年度任用職員の募集（経営相談員） / 締切 2026-12-15）
 
 ## 📋 全案件（スコア順・締切済み除く）
 
@@ -104,7 +94,6 @@
 - chusho-nintei: fetch failed: https://www.chusho.meti.go.jp/keiei/kakushin/nintei/ (Error: HTTP 403)
 - kanto-meti-oi: fetch failed: https://www.kanto.meti.go.jp/seisaku/open_innovation/index.html (Error: HTTP 403)
 - kanto-meti-koubo: fetch failed: https://www.kanto.meti.go.jp/koubo/index.html (Error: HTTP 403)
-- monodukuri-hojo: fetch failed: https://portal.monodukuri-hojo.jp/ (TypeError: fetch failed)
 - tochigi-cgc: fetch failed: https://www.cgc-tochigi.or.jp/network_03 (TypeError: fetch failed)
 - utsunomiya-digital: robots.txt disallows: https://u-digitalsquare.jp/
 
