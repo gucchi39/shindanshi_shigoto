@@ -1,7 +1,20 @@
-# 公的機関 案件レポート (2026-12-13)
+# 公的機関 案件レポート (2026-12-14)
 
-- 収集済み: 80件（うち募集中・通年など 77件）
-- 今回の新着: 0件 / 取得失敗: 5件
+- 収集済み: 81件（うち募集中・通年など 78件）
+- 今回の新着: 3件 / 取得失敗: 6件
+
+## ⏰ 締切間近
+
+- **本日締切** [創業支援施設の運営事業（多摩）におけるインキュベーションマネージャー募集について](https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/2611/25_01.html)（東京都中小企業振興公社 専門家募集 / 締切 2026-12-14）
+- **本日締切** [東京都伝統工芸品の商品開発支援事業 商品開発アドバイザーの募集について](https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/2612/14_01.html)（東京都中小企業振興公社 専門家募集 / 締切 2026-12-14）
+
+## 🆕 新着
+
+| スコア | 案件 | 機関 | エリア | 締切/状態 | 要件・注意 |
+|---|---|---|---|---|---|
+| 60 | [IT導入補助金 IT導入支援事業者 が更新されました](https://it-shien.smrj.go.jp/) | IT導入補助金 IT導入支援事業者 | 全国 | 締切 |  |
+| 41 | [東京都伝統工芸品の商品開発支援事業 商品開発アドバイザーの募集について](https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/2612/14_01.html) | 東京都中小企業振興公社 専門家募集 | 東京都 | 2026-12-14 |  |
+| 26 | [栃木県庁 産業労働観光部 が更新されました](https://www.pref.tochigi.lg.jp/sangyou/index.html) | 栃木県庁 産業労働観光部 | 栃木県 | 不明 |  |
 
 ## 📋 全案件（スコア順・締切済み除く）
 
@@ -43,6 +56,7 @@
 | 41 | [三重県よろず支援拠点 生産性向上支援サポーターの公募を開始いたしました。（令和８年１１月４日（水） 正午必着）](https://www.miesc.or.jp/2026/10/22/905426) | よろず支援拠点 全国本部 公募一覧 | 全国 | 2026-11-20 |  |
 | 41 | [愛知県よろず支援拠点生産性向上支援サポーターの公募を開始いたしました。（令和８年１１月１３日（金) 17：00 まで 必着）](https://www.aibsc.jp/support/63392) | よろず支援拠点 全国本部 公募一覧 | 全国 | 不明 |  |
 | 41 | [非常勤嘱託職員（共済普及相談員）の 募集開始について](https://www.smrj.go.jp/recruiting/fqlu4c00000089k2-att/20260115_saiyo04.pdf) | 中小機構 関東本部 公募情報 | 関東 | 2026-02-09 |  |
+| 41 | [東京都伝統工芸品の商品開発支援事業 商品開発アドバイザーの募集について](https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/2612/14_01.html) | 東京都中小企業振興公社 専門家募集 | 東京都 | 2026-12-14 |  |
 | 40 | [秋田県よろず支援拠点サブチーフコーディネーター の公募を開始いたしました。（令和８年１２月２５日(金)１７時まで必着 ）](https://akita-yorozu.go.jp/boshuchu/post-5770) | よろず支援拠点 全国本部 公募一覧 | 全国 | 募集中 |  |
 | 39 | [航空宇宙産業への参入支援事業（宇宙製品等開発経費助成）に係る「コーディネータ」の随時募集について](https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/09_01.html) | 東京都中小企業振興公社 専門家募集 | 東京都 | 通年 |  |
 | 39 | [情報処理支援機関新規登録](https://www.smartsme.go.jp/tempregist) | 認定情報処理支援機関（スマートSMEサポーター） | 全国 | 不明 |  |
@@ -92,4 +106,5 @@
 - kanto-meti-koubo: fetch failed: https://www.kanto.meti.go.jp/koubo/index.html (Error: HTTP 403)
 - tochigi-cgc: fetch failed: https://www.cgc-tochigi.or.jp/network_03 (TypeError: fetch failed)
 - utsunomiya-digital: robots.txt disallows: https://u-digitalsquare.jp/
+- tokyo-yorozu-seisansei: fetch failed: https://tokyoyorozu-seisansei.go.jp/ (TypeError: fetch failed)
 

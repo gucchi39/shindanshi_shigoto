@@ -610,6 +610,23 @@
     "llm_processed": false
   },
   {
+    "id": "2ae100e30c0a",
+    "title": "東京都伝統工芸品の商品開発支援事業 商品開発アドバイザーの募集について",
+    "org": "東京都中小企業振興公社 専門家募集",
+    "source_id": "tokyo-kosha-senmonka",
+    "category": "prefecture",
+    "area": "東京都",
+    "deadline": "2026-12-14",
+    "status": "不明",
+    "url": "https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/2612/14_01.html",
+    "source_type": "detail",
+    "fetched_at": "2026-12-14T09:38:11.797Z",
+    "first_seen": "2026-12-14T09:38:11.797Z",
+    "match_score": 41,
+    "match_reason": "エリア一致(東京都) / 近郊(東京) / 専門一致: 販路開拓",
+    "llm_processed": false
+  },
+  {
     "id": "70ab7b8f79b4",
     "title": "秋田県よろず支援拠点サブチーフコーディネーター の公募を開始いたしました。（令和８年１２月２５日(金)１７時まで必着 ）",
     "org": "よろず支援拠点 全国本部 公募一覧",
