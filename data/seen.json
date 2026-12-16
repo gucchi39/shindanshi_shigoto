@@ -1,232 +1,232 @@
 {
   "pages": {
     "smrj-procurement": {
-      "hash": "9fb693e1762f38c0",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "8ae85ed070ed0794",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "yorozu-honbu": {
       "hash": "949a47118618dad5",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "inpit-chizai": {
       "hash": "b49371e159bab8b5",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "jetro-procurement": {
-      "hash": "6af7cf9b50bb2a04",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "fe55a1594a9a4a3a",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "shoukei-portal": {
       "hash": "9a7624b6842585fc",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "smrj-businest": {
       "hash": "b23d1e7514ac8aab",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "it-shien": {
-      "hash": "a3f50648e60f0080",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "e71f7b0f712d92af",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "pro-jinzai": {
       "hash": "c437e3fc12169f18",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "monodukuri-hojo": {
       "hash": "96454d492fd189c2",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "tochigi-iin": {
-      "hash": "b685cece004fd6b9",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "3f9fd2adc31917f3",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "tochigi-yorozu": {
       "hash": "e85a4c973a4d3d0d",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "tochigi-shokokai": {
       "hash": "dc63ddabc98f13ba",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "tochigi-cgc": {
       "hash": "eb3ffcea90acf47f",
       "last_fetched": "2026-10-21T00:02:48.609Z"
     },
     "tochigi-pref-sangyo": {
-      "hash": "50ac026f47f85030",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "6d63ddf9082edde5",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "oyama-cci": {
       "hash": "6f9f134f2a68c735",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "utsunomiya-cci": {
       "hash": "50f1a4c38c6ac6cb",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "iis-net": {
       "hash": "85b14e1a569f6585",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "ib-shokoren": {
       "hash": "c477d91fb6a360b2",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "ibaraki-cgc": {
       "hash": "45b6242dc726534b",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "koga-cci": {
       "hash": "f5210a7c0e5b957d",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "mito-cci": {
       "hash": "0cd69eecab166b1a",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "saitama-dx": {
       "hash": "75f79f1a3a02751a",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "sozo-saitama": {
-      "hash": "f3e92c210b4c0830",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "03b424e223332b1e",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "saitama-cgc": {
       "hash": "16653dbbf589a040",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "saitama-cci": {
       "hash": "9fd32289dc4a1bf9",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "kumagaya-cci": {
-      "hash": "4b6e9eb26be340f9",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "02ddb6f7099c4466",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "tokyo-kosha-senmonka": {
       "hash": "32a2d0c55774e2c7",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "startup-station": {
       "hash": "3944d5bc4964441d",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "tokyo-cgc": {
       "hash": "d222365ef35ccfe0",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "tokyo-cci": {
-      "hash": "ea116f3cca07756e",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "eae5d80117301da2",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "taito-sangyo": {
       "hash": "cfbb76edf6c3c780",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "pio-ota": {
-      "hash": "1115ce518a1cb1a6",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "63af8f9da1933a35",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "minato-sansin": {
-      "hash": "34b991d936a19f61",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "f018ec002d9d753e",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "sumida-bsc": {
       "hash": "85659b08bfbd1bf2",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "toshima-biz": {
       "hash": "1c91b6853202f247",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "itabashi-kigyou": {
       "hash": "74eebe01646443b9",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "tokyo-yorozu": {
-      "hash": "0cf9b133047f355d",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "7de89492a7eff525",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "ashikaga-cci": {
-      "hash": "66dcd067c59d0c30",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "6e8f338f85dcb40b",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "tochigi-cci": {
       "hash": "2ca45821c9a64ec1",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "sano-cci": {
       "hash": "83b157fb66f58745",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "moka-cci": {
       "hash": "5573c32a456119cd",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "tochigi-shoukei": {
       "hash": "cc05d37bad2c8a9d",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "shimodate-cci": {
-      "hash": "b8b6b47466dc631d",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "80c7d6a69bda8f19",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "yuuki-cci": {
       "hash": "73a3a58d16fe65c7",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "tsuchiura-cci": {
       "hash": "ab75ba7893028f20",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "kawaguchi-cci": {
       "hash": "877b594ad2ef31d8",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "kawagoe-cci": {
       "hash": "25904567d7fdfdad",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "shinagawa-mics": {
       "hash": "a8a1aa80b89ca7f6",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "koto-chusho": {
       "hash": "814dc776d4d4edec",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "smartsme": {
       "hash": "5d0f7548648d0f8a",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "saitama-j-senmonka": {
       "hash": "3b300d1409df5a42",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "saitama-yorozu": {
-      "hash": "833b062d56d5814e",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "d0c68e97b33473d9",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "saitama-j-info": {
-      "hash": "96925603a67c5bfe",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "64406aaf96947902",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "saitama-keiei-supporter": {
       "hash": "24b530cc805c29b2",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "shinjuku-kaikei": {
       "hash": "117f2a56e888e21e",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "smrj-kanto-solicitation": {
       "hash": "5b54f3b7b35c32da",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "minato-kaikei": {
-      "hash": "fce44c3b43b0f082",
-      "last_fetched": "2026-12-15T15:35:28.744Z"
+      "hash": "1a70c95ec07afa5b",
+      "last_fetched": "2026-12-16T09:34:43.574Z"
     },
     "tokyo-yorozu-seisansei": {
       "hash": "9153ff92a6659cbc",
@@ -2343,6 +2343,11 @@
       "url": "https://www.pio-ota.jp/news/recruitment/open-call/2026sogyosoudanin_recruitment",
       "first_seen": "2026-12-15T15:35:28.744Z",
       "source_id": "pio-ota"
+    },
+    "d34d84f1f82e": {
+      "url": "https://www.kumagayacci.or.jp/topics/17824",
+      "first_seen": "2026-12-16T09:34:43.574Z",
+      "source_id": "kumagaya-cci"
     }
   }
 }
