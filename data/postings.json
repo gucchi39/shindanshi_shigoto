@@ -496,6 +496,23 @@
     "llm_processed": false
   },
   {
+    "id": "e9d9ee7daaf9",
+    "title": "BCP策定支援事業におけるBCP策定推進アドバイザーの募集について",
+    "org": "東京都中小企業振興公社 専門家募集",
+    "source_id": "tokyo-kosha-senmonka",
+    "category": "prefecture",
+    "area": "東京都",
+    "deadline": "2027-01-05",
+    "status": "不明",
+    "url": "https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/2612/18-01.html",
+    "source_type": "detail",
+    "fetched_at": "2026-12-17T01:53:06.593Z",
+    "first_seen": "2026-12-17T01:53:06.593Z",
+    "match_score": 43,
+    "match_reason": "エリア一致(東京都) / 近郊(東京) / 専門一致: デジタル",
+    "llm_processed": false
+  },
+  {
     "id": "6538ec58df72",
     "title": "「高度外国人材スペシャリスト業務」に係る業務委託先の追加公募",
     "org": "JETRO 調達・公募情報",
