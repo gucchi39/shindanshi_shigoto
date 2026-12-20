@@ -1,17 +1,11 @@
-# 公的機関 案件レポート (2026-12-19)
+# 公的機関 案件レポート (2026-12-20)
 
 - 収集済み: 90件（うち募集中・通年など 86件）
-- 今回の新着: 5件 / 取得失敗: 6件
+- 今回の新着: 0件 / 取得失敗: 6件
 
-## 🆕 新着
+## ⏰ 締切間近
 
-| スコア | 案件 | 機関 | エリア | 締切/状態 | 要件・注意 |
-|---|---|---|---|---|---|
-| 60 | [IT導入補助金 IT導入支援事業者 が更新されました](https://it-shien.smrj.go.jp/) | IT導入補助金 IT導入支援事業者 | 全国 | 締切 |  |
-| 58 | [埼玉県 経営サポーター事業 が更新されました](https://www.pref.saitama.lg.jp/a0801/keiei-supporter.html) | 埼玉県 経営サポーター事業 | 埼玉県 | 不明 |  |
-| 36 | [令和9年度 マッチング支援に係る中小企業アドバイザーの公募について（北陸本部）](https://www.smrj.go.jp/procurement/solicitation/hhka200000001ah2.html) | 中小機構 調達・公募情報 | 全国 | 2026-12-18 |  |
-| 36 | [令和9年度 中小企業アドバイザー（国際化・販路開拓）の公募について（販路支援部）](https://www.smrj.go.jp/procurement/solicitation/hhka200000000w02.html) | 中小機構 調達・公募情報 | 全国 | 2026-12-18 |  |
-| 26 | [栃木県庁 産業労働観光部 が更新されました](https://www.pref.tochigi.lg.jp/sangyou/index.html) | 栃木県庁 産業労働観光部 | 栃木県 | 不明 |  |
+- **本日締切** [令和9年度 デジタルマーケティング支援事業(国内向け)におけるデジタルマーケティングアドバイザー募集について](https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/2611/30_01.html)（東京都中小企業振興公社 専門家募集 / 締切 2026-12-20）
 
 ## 📋 全案件（スコア順・締切済み除く）
 
@@ -110,6 +104,6 @@
 - kanto-meti-oi: fetch failed: https://www.kanto.meti.go.jp/seisaku/open_innovation/index.html (Error: HTTP 403)
 - kanto-meti-koubo: fetch failed: https://www.kanto.meti.go.jp/koubo/index.html (Error: HTTP 403)
 - tochigi-cgc: fetch failed: https://www.cgc-tochigi.or.jp/network_03 (TypeError: fetch failed)
-- saitama-cci: fetch failed: https://www.saitamacci.or.jp/ (TypeError: fetch failed)
+- shinagawa-mics: fetch failed: https://www.mics.city.shinagawa.tokyo.jp/ (TypeError: fetch failed)
 - utsunomiya-digital: robots.txt disallows: https://u-digitalsquare.jp/
 
