@@ -400,6 +400,23 @@
     "llm_processed": false
   },
   {
+    "id": "222bbd7be976",
+    "title": "2026.12.28 お知らせ未分類 川口商工会議所 会員還元基金運用業務委託事業の公募について",
+    "org": "川口商工会議所",
+    "source_id": "kawaguchi-cci",
+    "category": "cci",
+    "area": "埼玉県川口市",
+    "deadline": "2027-01-04",
+    "status": "不明",
+    "url": "https://kawaguchicci.or.jp/uncategorized/kikin.html",
+    "source_type": "detail",
+    "fetched_at": "2026-12-29T03:54:54.140Z",
+    "first_seen": "2026-12-29T03:54:54.140Z",
+    "match_score": 49,
+    "match_reason": "エリア一致(埼玉県) / 専門一致: DX",
+    "llm_processed": false
+  },
+  {
     "id": "7600afabda35",
     "title": "高知県よろず支援拠点にてコーディネーターの公募を開始しました。（締切： 令和８年８月２８日 （金）１７時必着）",
     "org": "よろず支援拠点 全国本部 公募一覧",

@@ -1,12 +1,14 @@
-# 公的機関 案件レポート (2026-12-28)
+# 公的機関 案件レポート (2026-12-29)
 
-- 収集済み: 104件（うち募集中・通年など 100件）
-- 今回の新着: 1件 / 取得失敗: 5件
+- 収集済み: 105件（うち募集中・通年など 101件）
+- 今回の新着: 3件 / 取得失敗: 6件
 
 ## 🆕 新着
 
 | スコア | 案件 | 機関 | エリア | 締切/状態 | 要件・注意 |
 |---|---|---|---|---|---|
+| 60 | [IT導入補助金 IT導入支援事業者 が更新されました](https://it-shien.smrj.go.jp/) | IT導入補助金 IT導入支援事業者 | 全国 | 締切 |  |
+| 49 | [2026.12.28 お知らせ未分類 川口商工会議所 会員還元基金運用業務委託事業の公募について](https://kawaguchicci.or.jp/uncategorized/kikin.html) | 川口商工会議所 | 埼玉県川口市 | 2027-01-04 |  |
 | 26 | [栃木県庁 産業労働観光部 が更新されました](https://www.pref.tochigi.lg.jp/sangyou/index.html) | 栃木県庁 産業労働観光部 | 栃木県 | 不明 |  |
 
 ## 📋 全案件（スコア順・締切済み除く）
@@ -36,6 +38,7 @@
 | 49 | [課題解決型技術開発促進事業（試作品開発・改良助成）に係る「コーディネータ」募集について](https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/2609/11_01.html) | 東京都中小企業振興公社 専門家募集 | 東京都 | 2026-12-01 |  |
 | 49 | [アドバイザーのご紹介](https://www.smrj.go.jp/regional_hq/kanto/sme/jigyokei/f7mbjf000000f6at.html) | 中小機構 関東本部 公募情報 | 関東 | 不明 |  |
 | 49 | [総合相談業務における専門相談員の募集について ＜総合相談事業（多摩支社）＞](https://www.tokyo-kosha.or.jp/kosha/senmonka-bosyu/2612/21_02.html) | 東京都中小企業振興公社 専門家募集 | 東京都 | 2027-01-22 | ⚠6.応募要件（令和9年4月1日時点で以下のすべてを満たす方） 中小企業診断士を取得後5年以上経過し、かつ当該専門分野に関する事業を主とする方。 /  |
+| 49 | [2026.12.28 お知らせ未分類 川口商工会議所 会員還元基金運用業務委託事業の公募について](https://kawaguchicci.or.jp/uncategorized/kikin.html) | 川口商工会議所 | 埼玉県川口市 | 2027-01-04 |  |
 | 46 | [高知県よろず支援拠点にてコーディネーターの公募を開始しました。（締切： 令和８年８月２８日 （金）１７時必着）](https://joho-kochi.or.jp/pdf/2026/yorozu.pdf) | よろず支援拠点 全国本部 公募一覧 | 全国 | 不明 |  |
 | 46 | [「茨城県よろず支援拠点生産性向上支援センター「生産性向上支援サポーター」募集」のご案内](https://seisansei.yorozu-ibaraki.go.jp/news/ak5trtpq0vmkt9t9jtx82gi2) | いばらき中小企業グローバル推進機構 | 茨城県 | 不明 |  |
 | 46 | [秋田県よろず支援拠点コーディネーターの公募を開始いたしました。（令和８年１２月３１日（木）必着）](https://akita-yorozu.go.jp/boshuchu/post-5425) | よろず支援拠点 全国本部 公募一覧 | 全国 | 募集中 |  |
@@ -120,5 +123,6 @@
 - kanto-meti-oi: fetch failed: https://www.kanto.meti.go.jp/seisaku/open_innovation/index.html (Error: HTTP 403)
 - kanto-meti-koubo: fetch failed: https://www.kanto.meti.go.jp/koubo/index.html (Error: HTTP 403)
 - tochigi-cgc: fetch failed: https://www.cgc-tochigi.or.jp/network_03 (TypeError: fetch failed)
+- saitama-cci: fetch failed: https://www.saitamacci.or.jp/ (TypeError: fetch failed)
 - utsunomiya-digital: robots.txt disallows: https://u-digitalsquare.jp/
 
