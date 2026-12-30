@@ -1,15 +1,7 @@
-# 公的機関 案件レポート (2026-12-29)
+# 公的機関 案件レポート (2026-12-30)
 
 - 収集済み: 105件（うち募集中・通年など 101件）
-- 今回の新着: 3件 / 取得失敗: 6件
-
-## 🆕 新着
-
-| スコア | 案件 | 機関 | エリア | 締切/状態 | 要件・注意 |
-|---|---|---|---|---|---|
-| 60 | [IT導入補助金 IT導入支援事業者 が更新されました](https://it-shien.smrj.go.jp/) | IT導入補助金 IT導入支援事業者 | 全国 | 締切 |  |
-| 49 | [2026.12.28 お知らせ未分類 川口商工会議所 会員還元基金運用業務委託事業の公募について](https://kawaguchicci.or.jp/uncategorized/kikin.html) | 川口商工会議所 | 埼玉県川口市 | 2027-01-04 |  |
-| 26 | [栃木県庁 産業労働観光部 が更新されました](https://www.pref.tochigi.lg.jp/sangyou/index.html) | 栃木県庁 産業労働観光部 | 栃木県 | 不明 |  |
+- 今回の新着: 0件 / 取得失敗: 6件
 
 ## 📋 全案件（スコア順・締切済み除く）
 
@@ -124,5 +116,5 @@
 - kanto-meti-koubo: fetch failed: https://www.kanto.meti.go.jp/koubo/index.html (Error: HTTP 403)
 - tochigi-cgc: fetch failed: https://www.cgc-tochigi.or.jp/network_03 (TypeError: fetch failed)
 - saitama-cci: fetch failed: https://www.saitamacci.or.jp/ (TypeError: fetch failed)
-- utsunomiya-digital: robots.txt disallows: https://u-digitalsquare.jp/
+- utsunomiya-digital: fetch failed: https://u-digitalsquare.jp/ (TypeError: fetch failed)
 
